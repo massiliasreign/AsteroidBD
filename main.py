@@ -1,7 +1,7 @@
 from logger import log_state
 for event in pygame.event.get():
     if event.type == pygame.QUIT:
-        return
+        pass
 from constants import SCREEN_WIDTH
 from constants import SCREEN_HEIGHT
 import pygame
